@@ -1,6 +1,6 @@
 # Hi,I'm Kasperi
 
-I'm an anesthesia nurse from Kuopio, and I'm interested in how technology could make everyday work in healthcare easier. I'm especially interested in application usability, testing, and development ideas that come from practical work.
+I'm an anesthesia nurse from Finland, and I'm interested in how technology could make everyday work in healthcare easier. I'm especially interested in application usability, testing, and development ideas that come from practical work.
 
 I'm learning app development as a hobby through my own projects. I make use of AI-assisted tools in my development work, while also practicing GitHub, UI design, and application testing.
 
